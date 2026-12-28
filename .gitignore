@@ -15,3 +15,8 @@ venv/
 
 # IDE
 .vscode/
+
+# Build artifacts
+*.egg-info/
+build/
+dist/
